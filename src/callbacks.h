@@ -1,9 +1,6 @@
 #include <gtk/gtk.h>
 
 
-void
-on_membre_clicked                      (GtkButton       *button,
-                                        gpointer         user_data);
 
 void
 on_demande_clicked                     (GtkButton       *button,
